@@ -154,3 +154,10 @@ header{overflow:hidden}header .wrap{min-width:0}header nav{min-width:0;white-spa
 .ab-hero{padding:54px 24px 50px}
 
 header.sh{position:static;z-index:auto;border:0;background:none;top:auto}
+
+/* subtle, elegant headers */
+.ab-hero,.tl-hero{background:#fff;padding:54px 24px 0;border:0}
+.ab-hero h1,.tl-hero h1{font:600 12px/1 Manrope,Helvetica,Arial,sans-serif;letter-spacing:.38em;text-transform:uppercase;color:#B8934A;margin:0}
+.tl-hero .ab-k{display:none}.tl-hero .ab-s{margin-top:16px;font-size:clamp(18px,3vw,22px);color:#444}
+.ab-h{font-weight:400}.ab-q{font-weight:400}.pr h3{font-weight:400}.steps b{font-weight:400}
+.ab-sec:first-of-type{padding-top:36px}
