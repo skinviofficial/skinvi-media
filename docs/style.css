@@ -98,3 +98,9 @@ label{display:block;margin:12px 0;font-size:14px;color:var(--muted)}label select
 @media(max-width:600px){header .wrap{height:68px;padding:0 14px}header img{height:48px;width:48px}nav a{margin-left:11px;font-size:13px}.chips{gap:4px 14px}}
 
 .launch-bar{background:#171717;color:#F4EFE3;text-align:center;font:600 13px/1.4 Manrope,Helvetica,Arial,sans-serif;padding:9px 14px;letter-spacing:.02em}.launch-bar span{color:#FFD700;text-transform:uppercase;letter-spacing:.14em;margin-right:8px}.launch-bar a{color:#FFD700;text-decoration:underline}.eyebrow{font:600 13px Manrope,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8A6A1E;margin:0 0 10px}
+
+/* shop: product photos + launching-soon banner */
+.sv .pi{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:10%;z-index:1}
+.soon{max-width:640px;margin:0 auto 40px;text-align:center;border:2px solid var(--gold);border-radius:14px;padding:22px 26px;background:#FFFBE6}
+.soon .sk{font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,5vw,40px);font-weight:700;margin:0 0 6px}
+.soon .sx{margin:0;color:#3a3a3a;line-height:1.55}
