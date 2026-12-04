@@ -101,6 +101,10 @@ label{display:block;margin:12px 0;font-size:14px;color:var(--muted)}label select
 
 /* shop: product photos + launching-soon banner */
 .sv .pi{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:10%;z-index:1}
-.soon{max-width:640px;width:calc(100% - 32px);margin:28px auto 40px;text-align:center;border:3px solid #B8934A;border-radius:28px;padding:26px 28px;background:#fff}
-.soon .sk{font-family:"Times New Roman",Georgia,serif;font-size:clamp(28px,5vw,40px);font-weight:700;margin:0 0 8px;color:#171717}
-.soon .sx{margin:0;color:#3a3a3a;line-height:1.55}
+
+.soon{max-width:640px;width:calc(100% - 32px);margin:28px auto 40px;text-align:center;background:#111;color:#fff;border-radius:28px;padding:38px 28px 34px}
+.soon .sq{font:700 13px/1 Manrope,Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#C9A24A;margin:0 0 18px}
+.soon .sk{font-family:"Times New Roman",Georgia,serif;font-size:clamp(30px,6vw,46px);font-weight:700;line-height:1.15;margin:0}
+.soon .sk em{color:#C9A24A;font-weight:400}
+.soon hr{width:56px;border:0;border-top:1px solid #C9A24A;margin:22px auto}
+.soon .sx{margin:0 auto;max-width:46ch;color:#e9e4d6;line-height:1.6;font-size:15px}
