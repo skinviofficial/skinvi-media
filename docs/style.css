@@ -152,3 +152,5 @@ html,body{overflow-x:hidden;max-width:100%}html{overscroll-behavior-y:none}
 header{overflow:hidden}header .wrap{min-width:0}header nav{min-width:0;white-space:nowrap}
 @media(max-width:380px){header .wrap{padding:0 10px}header img{height:42px;width:42px}nav a{margin-left:8px;font-size:12px}}
 .ab-hero{padding:54px 24px 50px}
+
+header.sh{position:static;z-index:auto;border:0;background:none;top:auto}
