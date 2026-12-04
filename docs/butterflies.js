@@ -12,11 +12,11 @@ function fly(el){
   for(let i=1;i<=n;i++){x+=(fromLeft?1:-1)*(W+120)/n;y=Math.min(H-40,Math.max(20,y+r(-H*.22,H*.22)));pts.push([x,y]);}
   const kf=pts.map((p,i)=>({transform:`translate(${p[0]}px,${p[1]}px) rotate(${fromLeft?70:-70}deg)`,offset:i/n}));
   const a=el.animate(kf,{duration:r(9000,15000),easing:"ease-in-out",fill:"forwards"});
-  a.onfinish=()=>{el.style.opacity=0;setTimeout(()=>fly(el),r(6000,22000))};
+  a.onfinish=()=>{el.style.opacity=0;setTimeout(()=>fly(el),r(3000,9000))};
   el.style.opacity=.95;
 }
 for(let i=0;i<4;i++){
   const el=document.createElement("span");el.className="bf";el.innerHTML=SVG;el.style.opacity=0;layer.appendChild(el);
-  setTimeout(()=>fly(el),r(1500,12000)+i*3000);
+  setTimeout(()=>fly(el),r(300,1500)+i*1200);
 }
 })();

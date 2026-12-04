@@ -147,3 +147,8 @@ label{display:block;margin:12px 0;font-size:14px;color:var(--muted)}label select
 .btn.ghost{background:#fff;color:#171717;border:1px solid #171717}
 .ab-sec.soft .ab-h{text-align:center;color:#171717}
 .tl .panel>p,.tl .panel #ck>p,.tl .panel #rb>p{font-size:16px;line-height:1.6;color:#444}.tl .res p{font-size:15px;line-height:1.55;color:#333}
+
+html,body{overflow-x:hidden;max-width:100%}html{overscroll-behavior-y:none}
+header{overflow:hidden}header .wrap{min-width:0}header nav{min-width:0;white-space:nowrap}
+@media(max-width:380px){header .wrap{padding:0 10px}header img{height:42px;width:42px}nav a{margin-left:8px;font-size:12px}}
+.ab-hero{padding:54px 24px 50px}
